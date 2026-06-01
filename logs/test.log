@@ -2,8 +2,8 @@
 platform linux -- Python 3.10.12, pytest-9.0.3, pluggy-1.6.0
 rootdir: /root/agent_harness_demo
 configfile: pytest.ini
-collected 5 items
+collected 7 items
 
-tests/test_calculator.py .....                                           [100%]
+tests/test_calculator.py .......                                         [100%]
 
-============================== 5 passed in 0.01s ===============================
+============================== 7 passed in 0.01s ===============================

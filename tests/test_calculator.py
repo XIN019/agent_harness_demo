@@ -1,6 +1,6 @@
 import pytest
 
-from src.calculator import add, subtract, multiply, divide
+from src.calculator import add, subtract, multiply, divide, mod
 
 
 def test_add():
@@ -22,3 +22,11 @@ def test_divide():
 def test_divide_by_zero():
     with pytest.raises(ValueError):
         divide(10, 0)
+
+def test_mod():
+    assert mod(10, 3) == 1
+
+
+def test_mod_by_zero():
+    with pytest.raises(ValueError):
+        mod(10, 0)
